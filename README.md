@@ -3,7 +3,7 @@
 **Hierarchical Response Preservation for Continual Adaptation of Zero-Shot Graph–Text Models**
 
 Haopeng Zhang, Yuhan Wang, Yubing Su, Yingxin Chen, Xiao Wang, Ruijie Wang, Jianxin Li  
-Beihang University · [Paper](https://arxiv.org/abs/2609.33607) · [OpenReview](https://openreview.net/forum?id=MSbtARE3Xf)
+Beihang University · [Project page](https://pppphop.github.io/HiRP-ICLR2027/) · [Paper](https://arxiv.org/abs/2609.33607) · [OpenReview](https://openreview.net/forum?id=MSbtARE3Xf)
 
 When new classes arrive, an old example can lose its prediction even if the ranking among old classes stays unchanged. HiRP preserves the probability of each old class and the **total** probability of new classes on unlabeled support features. The model can still learn to distinguish the new classes from one another.
 
