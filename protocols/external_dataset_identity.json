@@ -1,0 +1,20 @@
+{
+  "sports_fitness": {
+    "original_node_count": 173055,
+    "train_graph_count": 34611,
+    "validation_graph_count": 17305,
+    "sealed_test_count": 121139,
+    "class_count": 13,
+    "walk_steps": 256,
+    "source": {}
+  },
+  "actor_hetgb": {
+    "original_node_count": 4416,
+    "train_graph_count": 2116,
+    "validation_graph_count": 1411,
+    "sealed_test_count": 889,
+    "class_count": 5,
+    "walk_steps": 64,
+    "source": {}
+  }
+}

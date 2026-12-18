@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+cache/
+runs/
+checkpoints/
+processed_data/
+target_data/
+*.pt
+!protocols/reference.pt
+*.pth
+*.zip
+.env

@@ -1,0 +1,5 @@
+# Install PyTorch for your device first.
+numpy==1.26.4
+scipy>=1.11,<1.16
+torch-geometric==2.7.0
+transformers==4.44.2
